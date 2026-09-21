@@ -22,4 +22,14 @@
 
 ```
 01_chapter_Javascript/iq_notes/<Concept_Name>.md
+
+Explain [YOUR CONCEPT] in a table view with clear comparison columns. 
+Use a simple code/file example to walk through each layer. 
+Save it as a `.md` file inside the `IQ_Notes` folder. 
+Follow the same visual style as `Source_Code_ByteCODE_Binary_IQ.md` — breakdown table, example walkthrough, pipeline diagram, and TL;DR.
+
+whatever the commands in the VS code that we have, I want you to put them in the tabular form, amd store it into the IQ_Notes as 03_commands_mac.md, 03_commands_win.md file. Please share the commands for Mac as a different file as well as for Windows as a different file.
+
+can you also create a 01_Identifier_Rules.md file where you mention identifier rules in the javascript? put then into the Iq_Notes folder
+
 ```
